@@ -58,6 +58,5 @@ The **server** waits for two players to connect and then automatically starts th
       |   |  
     your move: 
 
-
-## 📄 License
-This project is open source and available under the MIT License.
+### C++ simple version
+the directory /cpp contains a C++ implementation  
