@@ -1,4 +1,4 @@
-# ❌⭕ Tic-Tac-Toe over Sockets
+# ❌⭕ Socket Tic-Tac-Toe
 
 ![Language](https://img.shields.io/badge/language-C-blue.svg)
 ![API](https://img.shields.io/badge/API-sockets-green.svg)
